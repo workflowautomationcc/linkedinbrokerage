@@ -1,0 +1,69 @@
+Understood. No commentary. **Only prompts.**
+**Lane 1 only.**
+**US domestic trucking only.**
+**5 substyles × 3 images each = 15 full prompts.**
+Each line is copy-paste ready.
+
+---
+
+# **LANE 1 — Semi-Abstract Industrial (US Domestic Trucking)**
+
+---
+
+## **Substyle 1 — Geometric / Structured**
+
+(clean, precise, controlled)
+
+1. semi-abstract geometric industrial visual showing US domestic refrigerated trucking, structured composition, sharp lines, clean shapes, muted professional colors, modern B2B logistics style, no ships, no ports, no text, no logos
+2. semi-abstract geometric industrial visual showing temperature-controlled freight moving across the United States, structured composition, sharp lines, clean shapes, muted professional colors, modern B2B logistics style, no ships, no ports, no text, no logos
+3. semi-abstract geometric industrial visual showing coordination between warehouse and truck in US domestic freight, structured composition, sharp lines, clean shapes, muted professional colors, modern B2B logistics style, no ships, no ports, no text, no logos
+
+---
+
+## **Substyle 2 — Atmospheric / Soft Industrial**
+
+(calm, serious, less rigid)
+
+4. semi-abstract atmospheric industrial visual showing US domestic refrigerated trucking operations, soft lighting, subtle gradients, calm professional tone, muted industrial palette, modern B2B logistics style, no ships, no ports, no text, no logos
+5. semi-abstract atmospheric industrial visual showing cold-chain freight moving within the United States, soft lighting, subtle gradients, calm professional tone, muted industrial palette, modern B2B logistics style, no ships, no ports, no text, no logos
+6. semi-abstract atmospheric industrial visual showing temperature-controlled freight handoff at warehouse in the US, soft lighting, subtle gradients, calm professional tone, muted industrial palette, modern B2B logistics style, no ships, no ports, no text, no logos
+
+---
+
+## **Substyle 3 — Technical / Precision**
+
+(process-focused, credible)
+
+7. semi-abstract technical industrial visual showing US domestic freight execution process, precise layout, technical clarity, controlled composition, neutral industrial colors, modern B2B logistics style, no ships, no ports, no text, no logos
+8. semi-abstract technical industrial visual showing refrigerated shipment tracking within the United States, precise layout, technical clarity, controlled composition, neutral industrial colors, modern B2B logistics style, no ships, no ports, no text, no logos
+9. semi-abstract technical industrial visual showing coordination of temperature-controlled trucking operations in the US, precise layout, technical clarity, controlled composition, neutral industrial colors, modern B2B logistics style, no ships, no ports, no text, no logos
+
+---
+
+## **Substyle 4 — Motion / Flow**
+
+(dynamic but controlled)
+
+10. semi-abstract industrial visual emphasizing motion and flow of US domestic refrigerated trucking, dynamic composition, directional movement, controlled energy, muted professional colors, modern B2B logistics style, no ships, no ports, no text, no logos
+11. semi-abstract industrial visual emphasizing movement of cold-chain freight across the United States, dynamic composition, directional movement, controlled energy, muted professional colors, modern B2B logistics style, no ships, no ports, no text, no logos
+12. semi-abstract industrial visual emphasizing logistics handoff and timing in US domestic trucking, dynamic composition, directional movement, controlled energy, muted professional colors, modern B2B logistics style, no ships, no ports, no text, no logos
+
+---
+
+## **Substyle 5 — Minimal / Editorial Industrial**
+
+(very safe, very professional)
+
+13. semi-abstract minimal editorial industrial visual showing US domestic refrigerated freight, simple composition, restrained detail, high clarity, neutral professional palette, modern B2B logistics publication style, no ships, no ports, no text, no logos
+14. semi-abstract minimal editorial industrial visual showing temperature-controlled trucking within the United States, simple composition, restrained detail, high clarity, neutral professional palette, modern B2B logistics publication style, no ships, no ports, no text, no logos
+15. semi-abstract minimal editorial industrial visual showing reliable US domestic freight execution, simple composition, restrained detail, high clarity, neutral professional palette, modern B2B logistics publication style, no ships, no ports, no text, no logos
+
+---
+
+That’s **Lane 1 fully expanded with substyles**.
+
+Next logical step (when you’re ready):
+
+* You run these
+* Pick **1–2 substyles** that feel effortless
+* Then we lock that and move to **Lane 2 substyles** or **production prompts**

@@ -1,0 +1,101 @@
+---
+
+# **BASE 1 — Substyle 1 / Image 2**
+
+*(Refrigerated trailers at US distribution center exterior)*
+
+### **Variation 1 — Wide Lens / Deep Focus**
+
+1. realistic professional logistics scene showing a US distribution center exterior with **LIMIT 2-3 refrigerated trailers docked**, wide-angle lens, deep focus, sharp detail across entire frame, natural daylight, **no pallet jacks or workers visible**, **single unified fleet color denied (mixed manufacturer branding)**, accurate scale, documentary photography style, calm and trustworthy, no distortion, no text
+
+### **Variation 2 — Standard Lens / Balanced**
+
+2. realistic professional logistics scene showing a US distribution center exterior with **LIMIT 1-2 refrigerated trailers docked**, standard lens perspective, balanced composition, natural daylight, **no pallet jacks or workers**, **distinct trailer markings (non-uniform)**, accurate proportions, documentary photography style, calm and trustworthy, no distortion, no text
+
+### **Variation 3 — Compressed Lens / Calm**
+
+3. realistic professional logistics scene showing a US distribution center exterior with **LIMIT 2 refrigerated trailers**, slightly compressed lens, flatter perspective, calm framing, natural daylight, **clean dock area (no clutter)**, accurate scale, documentary photography style, calm and trustworthy, no distortion, no text
+
+### **Variation 4 — Shallow Depth of Field**
+
+4. realistic professional logistics scene showing delicate detail of a refrigerated trailer at a dock, **focus on rear door mechanics**, shallow depth of field, foreground sharp with softly blurred background, natural daylight, **no human elements**, accurate scale, documentary photography style, calm and trustworthy, no distortion, no text
+
+### **Variation 5 — Soft Contrast / Editorial**
+
+5. realistic professional logistics scene showing a US distribution center exterior with **LIMIT 1-2 parked refrigerated trailers**, soft contrast, slightly muted tones, editorial photography style, natural daylight, **open space emphasized**, accurate proportions, calm and trustworthy, no distortion, no text
+
+### **Variation 6 — Detail / Texture (Abstract)**
+
+6. realistic professional logistics scene showing extreme close-up detail of a white refrigerated trailer wall and metallic rivets, macro lens, abstract geometric composition, cool white tones, **no text or logos**, high texture quality, natural daylight, calm and trustworthy, no distortion
+
+### **Variation 7 — Low Angle / Hero**
+
+7. realistic professional logistics scene showing a US distribution center dock from a low angle looking up at **ONE single refrigerated trailer**, imposing scale, blue sky background, wide lens, strong perspective lines, **no people or equipment**, documentary photography style, calm and trustworthy, no distortion
+
+### **Variation 8 — Isometric / High Angle**
+
+8. realistic professional logistics scene showing a high-angle isometric view of a clean US distribution center yard, **LIMIT 2 parked trailers (spaced far apart)**, geometric order, concrete textures, **no clutter or workers**, natural daylight, accurate scale, documentary photography style, calm and trustworthy
+
+### **Variation 9 — POV / In-the-Action**
+
+9. realistic professional logistics scene from an eye-level perspective standing in a clean yard looking at **ONE refrigerated trailer backing in**, foreground blurred fence or bollard for depth, **no people visible**, natural daylight, authentic atmosphere, documentary photography style, calm and trustworthy
+
+### **Variation 10 — Golden Hour / Atmospheric**
+
+10. realistic professional logistics scene showing a US distribution center exterior with **LIMIT 1-2 trailers** during golden hour sunrise, warm lighting, long shadows, atmospheric haze, **no activity or workers**, cinematic documentary style, calm and trustworthy, no distortion
+
+---
+
+# **BASE 2 — Substyle 2 / Image 4**
+
+*(Refrigerated truck driving on US interstate highway)*
+
+### **Variation 1 — Side View / Wide Context**
+
+11. realistic professional logistics scene showing **ONE single refrigerated truck** driving on a US interstate highway, side view, wide lens, clear environment context, natural daylight, **tractor attached**, **rear doors closed**, accurate scale, documentary photography style, calm and trustworthy, no distortion, no text
+
+### **Variation 2 — Slight Motion Blur**
+
+12. realistic professional logistics scene showing **ONE single refrigerated truck** driving on a US interstate highway, side view, subtle motion blur in background, truck sharp, natural daylight, **no other trucks in immediate frame**, accurate proportions, documentary photography style, calm and trustworthy, no distortion, no text
+
+### **Variation 3 — Compressed Highway Look**
+
+13. realistic professional logistics scene showing **ONE single refrigerated truck** driving on a US interstate highway, compressed lens perspective, flattened background, steady framing, natural daylight, **rear refrigeration unit visible at front**, accurate scale, documentary photography style, calm and trustworthy, no distortion, no text
+
+### **Variation 4 — Shallow Depth / Subject Focus**
+
+14. realistic professional logistics scene showing **ONE single refrigerated truck** driving on a US interstate highway, shallow depth of field, truck in focus, background softly blurred, natural daylight, **no convoy**, accurate proportions, documentary photography style, calm and trustworthy, no distortion, no text
+
+### **Variation 5 — Cooler Color Temperature**
+
+15. realistic professional logistics scene showing **ONE single refrigerated truck** driving on a US interstate highway, slightly cooler color temperature, clean professional look, natural daylight, **highway signage implied but illegible**, accurate proportions, documentary photography style, calm and trustworthy, no distortion, no text
+
+### **Variation 6 — Detail / Motion (Wheel Focus)**
+
+16. realistic professional logistics scene showing close-up low angle of a semi-truck wheel in motion on asphalt, motion blur on road, sharp tire tread detail, silver rim, daylight, **no other vehicles**, high texture, documentary style, calm and reliable
+
+### **Variation 7 — Low Angle / Hero**
+
+17. realistic professional logistics scene showing **ONE single refrigerated truck** from a low angle on the highway, blue sky dominance, asphalt texture in foreground, powerful perspective, **no traffic**, natural daylight, documentary photography style, calm and trustworthy
+
+### **Variation 8 — High Angle / Drone**
+
+18. realistic professional logistics scene showing **ONE single refrigerated truck** driving on a straight US highway from a high-angle drone view, centered composition, green landscape buffers, symmetrical geometry, **no other cars**, natural daylight, documentary style
+
+### **Variation 9 — POV / Driver Perspective (Exterior)**
+
+19. realistic professional logistics scene showing a view from a highway overpass looking down at **ONE refrigerated truck passing underneath**, motion frozen, concrete textures, **no traffic jams**, natural daylight, authentic perspective, documentary style
+
+### **Variation 10 — Golden Hour / Atmospheric**
+
+20. realistic professional logistics scene showing **ONE single refrigerated truck** driving into the sunset on a US highway, warm golden backlighting, silhouette edges, lens flare, **open road**, cinematic documentary style, calm and trustworthy
+
+---
+
+That’s it.
+
+Run these **20 prompts** (10 per Base Scene).
+They now explicitly force the "Simplicity/Scale" rules from v2.1.
+Circle the 2–3 that feel right.
+
+no

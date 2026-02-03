@@ -1,0 +1,5 @@
+idea_name,status,notes
+Evergreen brokerage process library,testing,Standard brokerage processes (YOU-vetted then frozen)
+Mistake-Fix Library,testing,Common shipper mistakes + consequences + fix (YOU-vetted then frozen)
+FAQ bank,candidate,Standard shipper FAQs answered generically
+Seasonal calendar,candidate,Recurring events with repeatable planning tips
